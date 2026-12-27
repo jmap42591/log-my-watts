@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Which car do you use Log My Watts with?</title>
+<style>
+:root { color-scheme: light dark; --bg: #f4f6fb; --fg: #111827; --muted: #4b5563; --line: #d6dbe6; --link: #0b5bd3; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #050b1a; --fg: #e8ecf5; --muted: #a3acc0; --line: #243049; --link: #62a8ff; --card: #0d1730; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 28px; font-size: 15px; }
+a { color: var(--link); }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 21px; margin: 34px 0 10px; }
+p, li { color: var(--fg); }
+em { color: var(--muted); }
+code { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--card); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 15px; }
+th { font-weight: 600; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+
+form { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin-top: 20px; }
+label { display: block; font-size: 15px; color: var(--muted); margin: 14px 0 6px; }
+label:first-of-type { margin-top: 0; }
+input { width: 100%; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+button { margin-top: 18px; width: 100%; font: inherit; font-weight: 600; color: #fff; background: var(--link); border: 0; border-radius: 12px; padding: 12px; }
+button:disabled { opacity: .6; }
+.note { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+.error { font-size: 14px; color: #d33; min-height: 1em; margin: 10px 0 0; }
+.done { text-align: center; padding: 40px 0; }
+.done h2 { margin-top: 0; }
+</style>
+</head>
+<body><main>
+<nav><a href="index.html">Log My Watts</a><a href="privacy.html" data-t="privacy">Privacy</a></nav>
+<div id="intro">
+<h1 data-t="title">Which car do you use Log My Watts with?</h1>
+<p data-t="intro">Tell us the make and model of the car you use Log My Watts with. It helps other drivers see which cars work.</p>
+</div>
+<form id="car" action="https://docs.google.com/forms/d/e/1FAIpQLSeQjnPsad9ylhh1sNAZjBoYv25PgRLctH0UnrxrmKWi0fmS1A/formResponse" method="post" autocomplete="off" novalidate>
+<label for="make" data-t="make">Make</label>
+<input id="make" name="entry.1350133151" maxlength="60" autocapitalize="words" spellcheck="false" required>
+<label for="model" data-t="model">Model</label>
+<input id="model" name="entry.1751387380" maxlength="60" autocapitalize="words" spellcheck="false" required>
+<label for="battery" data-t="battery">Battery (kWh), optional</label>
+<input id="battery" name="entry.1455595438" maxlength="10" inputmode="decimal">
+<p class="error" id="error" aria-live="polite"></p>
+<button type="submit" data-t="send">Send anonymously</button>
+<p class="note" data-t="note">No name, no e-mail, no cookies. Nothing is sent until you tap Send, and only what is in the fields above.</p>
+</form>
+<div class="done" id="done" hidden>
+<h2 data-t="thanks">Thank you!</h2>
+<p data-t="counted">Your car has been counted. You can go back to the app now.</p>
+</div>
+<footer>Log My Watts is an independent app, not affiliated with, endorsed by or connected to CUPRA, SEAT, Volkswagen, Škoda, Audi or the Volkswagen Group.</footer>
+</main>
+<script>
+(function () {
+  var TEXT = {"en": {"title": "Which car do you use Log My Watts with?", "intro": "Tell us the make and model of the car you use Log My Watts with. It helps other drivers see which cars work.", "make": "Make", "model": "Model", "battery": "Battery (kWh), optional", "send": "Send anonymously", "note": "No name, no e-mail, no cookies. Nothing is sent until you tap Send, and only what is in the fields above.", "need": "Enter the make and the model.", "thanks": "Thank you!", "counted": "Your car has been counted. You can go back to the app now.", "failed": "That didn't work. Check your connection and try again.", "privacy": "Privacy"}, "pt": {"title": "Com que carro usa o Log My Watts?", "intro": "Diga-nos a marca e o modelo do carro com que usa o Log My Watts. Ajuda outros condutores a saber que carros funcionam.", "make": "Marca", "model": "Modelo", "battery": "Bateria (kWh), opcional", "send": "Enviar anonimamente", "note": "Sem nome, sem e-mail, sem cookies. Nada é enviado até tocar em Enviar, e só o que está nos campos acima.", "need": "Indique a marca e o modelo.", "thanks": "Obrigado!", "counted": "O seu carro foi contado. Já pode voltar à app.", "failed": "Não foi possível enviar. Verifique a ligação e tente de novo.", "privacy": "Privacidade"}, "es": {"title": "¿Con qué coche usas Log My Watts?", "intro": "Dinos la marca y el modelo del coche con el que usas Log My Watts. Ayuda a otros conductores a saber qué coches funcionan.", "make": "Marca", "model": "Modelo", "battery": "Batería (kWh), opcional", "send": "Enviar de forma anónima", "note": "Sin nombre, sin e-mail, sin cookies. No se envía nada hasta que tocas Enviar, y solo lo que hay en los campos de arriba.", "need": "Escribe la marca y el modelo.", "thanks": "¡Gracias!", "counted": "Tu coche se ha contado. Ya puedes volver a la app.", "failed": "No se ha podido enviar. Comprueba la conexión y vuelve a intentarlo.", "privacy": "Privacidad"}, "de": {"title": "Mit welchem Auto nutzt du Log My Watts?", "intro": "Sag uns Marke und Modell des Autos, mit dem du Log My Watts nutzt. Das hilft anderen Fahrern zu sehen, welche Autos funktionieren.", "make": "Marke", "model": "Modell", "battery": "Batterie (kWh), optional", "send": "Anonym senden", "note": "Kein Name, keine E-Mail, keine Cookies. Erst wenn du auf Senden tippst, wird etwas gesendet – und nur, was oben in den Feldern steht.", "need": "Gib Marke und Modell ein.", "thanks": "Danke!", "counted": "Dein Auto wurde gezählt. Du kannst jetzt zur App zurück.", "failed": "Das hat nicht geklappt. Prüfe deine Verbindung und versuche es noch einmal.", "privacy": "Datenschutz"}, "nl": {"title": "Met welke auto gebruik je Log My Watts?", "intro": "Vertel ons het merk en model van de auto waarmee je Log My Watts gebruikt. Zo zien andere rijders welke auto's werken.", "make": "Merk", "model": "Model", "battery": "Accu (kWh), optioneel", "send": "Anoniem versturen", "note": "Geen naam, geen e-mail, geen cookies. Er wordt niets verstuurd tot je op Versturen tikt, en alleen wat in de velden hierboven staat.", "need": "Vul het merk en het model in.", "thanks": "Bedankt!", "counted": "Je auto is meegeteld. Je kunt nu terug naar de app.", "failed": "Dat lukte niet. Controleer je verbinding en probeer het opnieuw.", "privacy": "Privacy"}, "fr": {"title": "Avec quelle voiture utilisez-vous Log My Watts ?", "intro": "Indiquez-nous la marque et le modèle de la voiture avec laquelle vous utilisez Log My Watts. Cela aide d'autres conducteurs à savoir quelles voitures fonctionnent.", "make": "Marque", "model": "Modèle", "battery": "Batterie (kWh), facultatif", "send": "Envoyer anonymement", "note": "Pas de nom, pas d'e-mail, pas de cookies. Rien n'est envoyé avant que vous touchiez Envoyer, et seulement ce qui figure dans les champs ci-dessus.", "need": "Indiquez la marque et le modèle.", "thanks": "Merci !", "counted": "Votre voiture a été comptée. Vous pouvez revenir à l'app.", "failed": "L'envoi n'a pas abouti. Vérifiez votre connexion et réessayez.", "privacy": "Confidentialité"}, "it": {"title": "Con quale auto usi Log My Watts?", "intro": "Dicci marca e modello dell'auto con cui usi Log My Watts. Aiuta altri automobilisti a sapere quali auto funzionano.", "make": "Marca", "model": "Modello", "battery": "Batteria (kWh), facoltativo", "send": "Invia in forma anonima", "note": "Niente nome, niente e-mail, niente cookie. Non viene inviato nulla finché non tocchi Invia, e solo ciò che è nei campi qui sopra.", "need": "Inserisci marca e modello.", "thanks": "Grazie!", "counted": "La tua auto è stata contata. Ora puoi tornare all'app.", "failed": "Invio non riuscito. Controlla la connessione e riprova.", "privacy": "Privacy"}, "pl": {"title": "Z jakim samochodem używasz Log My Watts?", "intro": "Podaj markę i model samochodu, z którym używasz Log My Watts. To pomaga innym kierowcom sprawdzić, które samochody działają.", "make": "Marka", "model": "Model", "battery": "Bateria (kWh), opcjonalnie", "send": "Wyślij anonimowo", "note": "Bez imienia, bez e-maila, bez plików cookie. Nic nie zostanie wysłane, dopóki nie stukniesz Wyślij – i tylko to, co jest w polach powyżej.", "need": "Wpisz markę i model.", "thanks": "Dziękujemy!", "counted": "Twój samochód został policzony. Możesz wrócić do aplikacji.", "failed": "Nie udało się wysłać. Sprawdź połączenie i spróbuj ponownie.", "privacy": "Prywatność"}, "da": {"title": "Hvilken bil bruger du Log My Watts med?", "intro": "Fortæl os mærke og model på den bil, du bruger Log My Watts med. Det hjælper andre bilister med at se, hvilke biler der virker.", "make": "Mærke", "model": "Model", "battery": "Batteri (kWh), valgfrit", "send": "Send anonymt", "note": "Intet navn, ingen e-mail, ingen cookies. Intet sendes, før du trykker på Send, og kun det, der står i felterne ovenfor.", "need": "Skriv mærke og model.", "thanks": "Tak!", "counted": "Din bil er talt med. Du kan nu gå tilbage til appen.", "failed": "Det lykkedes ikke. Tjek din forbindelse, og prøv igen.", "privacy": "Privatliv"}, "sv": {"title": "Vilken bil använder du Log My Watts med?", "intro": "Berätta vilket märke och vilken modell bilen har som du använder Log My Watts med. Det hjälper andra förare att se vilka bilar som fungerar.", "make": "Märke", "model": "Modell", "battery": "Batteri (kWh), valfritt", "send": "Skicka anonymt", "note": "Inget namn, ingen e-post, inga cookies. Inget skickas förrän du trycker på Skicka, och bara det som står i fälten ovan.", "need": "Fyll i märke och modell.", "thanks": "Tack!", "counted": "Din bil har räknats. Nu kan du gå tillbaka till appen.", "failed": "Det gick inte. Kontrollera anslutningen och försök igen.", "privacy": "Integritet"}, "nb": {"title": "Hvilken bil bruker du Log My Watts med?", "intro": "Fortell oss merke og modell på bilen du bruker Log My Watts med. Det hjelper andre bilister å se hvilke biler som fungerer.", "make": "Merke", "model": "Modell", "battery": "Batteri (kWh), valgfritt", "send": "Send anonymt", "note": "Ikke navn, ikke e-post, ingen informasjonskapsler. Ingenting sendes før du trykker på Send, og bare det som står i feltene over.", "need": "Skriv inn merke og modell.", "thanks": "Takk!", "counted": "Bilen din er telt med. Du kan gå tilbake til appen nå.", "failed": "Det gikk ikke. Sjekk tilkoblingen og prøv igjen.", "privacy": "Personvern"}}, ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSeQjnPsad9ylhh1sNAZjBoYv25PgRLctH0UnrxrmKWi0fmS1A/formResponse", FIELDS = {"make": "entry.1350133151", "model": "entry.1751387380", "battery": "entry.1455595438"};
+  var hash = new URLSearchParams(location.hash.slice(1));
+  var lang = (hash.get("lang") || navigator.language || "en").toLowerCase().split("-")[0];
+  if (lang === "no" || lang === "nn") lang = "nb";
+  var t = TEXT[lang] || TEXT.en;
+  document.documentElement.lang = TEXT[lang] ? lang : "en";
+  document.title = t.title;
+  document.querySelectorAll("[data-t]").forEach(function (el) { el.textContent = t[el.getAttribute("data-t")]; });
+  var form = document.getElementById("car"), error = document.getElementById("error"), button = form.querySelector("button");
+  ["make", "model", "battery"].forEach(function (k) { var v = hash.get(k); if (v) form.elements[k].value = v.slice(0, 60); });
+  form.addEventListener("input", function () { error.textContent = ""; });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var make = form.elements.make.value.trim(), model = form.elements.model.value.trim(), battery = form.elements.battery.value.trim();
+    if (!make || !model) { error.textContent = t.need; return; }
+    var body = new URLSearchParams();
+    body.append(FIELDS.make, make.slice(0, 60));
+    body.append(FIELDS.model, model.slice(0, 60));
+    body.append(FIELDS.battery, battery.slice(0, 10));
+    button.disabled = true;
+    fetch(ACTION, { method: "POST", mode: "no-cors", body: body, credentials: "omit", referrerPolicy: "no-referrer" })
+      .then(function () {
+        form.hidden = true;
+        document.getElementById("intro").hidden = true;
+        document.getElementById("done").hidden = false;
+      })
+      .catch(function () { error.textContent = t.failed; button.disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
