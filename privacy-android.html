@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log My Watts for Android – Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --bg: #f4f6fb; --fg: #111827; --muted: #4b5563; --line: #d6dbe6; --link: #0b5bd3; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #050b1a; --fg: #e8ecf5; --muted: #a3acc0; --line: #243049; --link: #62a8ff; --card: #0d1730; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 28px; font-size: 15px; }
+a { color: var(--link); }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 21px; margin: 34px 0 10px; }
+p, li { color: var(--fg); }
+em { color: var(--muted); }
+code { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--card); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 15px; }
+th { font-weight: 600; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body><main>
+<nav><a href="index.html">Log My Watts</a><a href="privacy.html">Privacy (iPhone)</a><a href="privacy-android.html">Privacy (Android)</a><a href="support.html">Support</a></nav>
+<h1>Log My Watts for Android – Privacy Policy</h1>
+<p><em>Last updated: 31 December 2026</em></p>
+<p>Log My Watts is an independent app that shows the trips, consumption and cost of your car from the data the car maker gives you under the EU Data Act. This page covers the Android app; the iPhone app has <a href="privacy.html">its own page</a>. <strong>Your data stays on your phone. The app sends nothing to the developer.</strong></p>
+<h2>What the app stores, and where</h2>
+<div class="table"><table><thead><tr><th>Data</th><th>Where it is kept</th></tr></thead><tbody><tr><td>Your car's readings (battery level, odometer, charging state, outside and battery temperature, window and lock reports, with their times) and the trips and charges worked out from them</td><td>In the app's private storage on your phone</td></tr><tr><td>Your settings (battery size, prices, units, appearance, your own trip splits and joins)</td><td>On your phone</td></tr><tr><td>The data files downloaded from the portal, as they came</td><td>On your phone, each for 30 days, then deleted automatically</td></tr><tr><td>The portal's one-time export, if you import it (Settings → Data import &amp; export)</td><td>Only the battery level, odometer, charging and temperatures, with their times, are read from it into the readings above. Positions, account details and everything else in the file are left out, and the file itself is not kept</td></tr><tr><td>Numbers for the Home Screen widgets (distance, energy and cost per day, the car's latest battery, range and odometer, and your usual consumption for the <strong>Can I make it?</strong> widget)</td><td>On your phone, in the app's private storage. Made again from the readings whenever they change</td></tr><tr><td>A photo of your car, if you add one (from the camera or the system photo picker), and your car's model and colour</td><td>On your phone only. The car is cut out of the photo on the phone (Google's ML Kit, on-device); the photo is never uploaded. The model and colour, not the photo, are in the app's own backup</td></tr><tr><td>The home place and your last searched places for <strong>Can I make it?</strong></td><td>On your phone only, in the app's settings. Left out of the app's own backup</td></tr><tr><td>When the 3-day free trial started</td><td>On your phone, and in Google's Block Store on the phone (set not to back up to the cloud), so reinstalling the app doesn't restart the trial</td></tr><tr><td>Only if you save a backup: a copy of the readings and settings (never the password)</td><td>One file per car, in the folder you choose with Android's file picker, or wherever you save it. The developer cannot see it</td></tr><tr><td>Your car account's e-mail and password (only if you sign in with them) and the portal session</td><td>On your phone, encrypted with a key from the Android Keystore that never leaves the phone. The app is left out of Android's cloud backup and device-to-device transfer, so none of this is copied anywhere</td></tr></tbody></table></div>
+<h2>What the app sends, and to whom</h2>
+<ul>
+<li>Your sign-in goes <strong>only</strong> to the Volkswagen Group's sign-in service (<code>identity.vwgroup.io</code> and <code>group.identity.vwgroup.io</code>), over an encrypted connection.</li>
+<li>Requests for your data files go <strong>only</strong> to the Volkswagen Group's EU Data Act portal (<code>eu-data-act.vwgroup-datahub.com</code>). How they handle your data is covered by their own privacy notice.</li>
+<li><strong>Can I make it?</strong>: the text you type to search for a place, the place you pick, your home place and, only when you tap the location button, your current location go to Google Maps Platform (Places and Routes, <code>places.googleapis.com</code> and <code>routes.googleapis.com</code>) to find the place, measure the road distance and look for chargers on the way, under Google's privacy policy. If those services are not available, the search uses Android's built-in Geocoder, which also asks Google. The app does not store or log your location.</li>
+<li><strong>Android Auto</strong> (the app on your car's screen): to show the chargers around you, the app sends your current location (or, without location permission, your home place) to Google Places; to answer <strong>Can I make it?</strong> for your home or a recent place, that place and where you are go to Google Routes, as on the phone. Nothing else is sent, and nothing is kept: the car screens show the same data as the phone, from the same storage on your phone.</li>
+<li>Only if you tap <strong>Google Maps</strong> or <strong>Waze</strong>, or <strong>Go</strong> or <strong>Charger</strong> in Android Auto: the app hands that app (in the car, the navigation app you use in Android Auto) the place you are going to, or the point to look for chargers around, under that app's own privacy policy.</li>
+<li>Google's ML Kit, which cuts the car out of your photo on the phone, sends Google basic diagnostics (device model, Android version, app version and how long the cut-out took) to keep the feature working. It never sends the photo.</li>
+<li>Nothing is sent to the developer of this app or to anyone else. The app contains no analytics, no advertising and no tracking.</li>
+</ul>
+<h2>The anonymous car question (on the website)</h2>
+<p>Once, the app asks which car you drive. If you tap <strong>Share anonymously</strong>, it opens a page on the app's website (<code>car.html</code>) in your browser, with your car's make, model and battery size filled in. The app puts them after the "#" of the page's address, a part that browsers never send to a server, so opening the page sends nothing. Only if you tap <strong>Send</strong> on that page are the make, model and battery size in its fields (you can change or clear them first) sent to a Google Form of the developer. No name, e-mail, VIN, account or location is asked for or sent. Google receives the request to deliver it, under Google's own privacy policy. The answers are only counted, to see which cars the app is used with, and cannot be linked to you.</p>
+<h2>Data collected by the developer</h2>
+<p>None by the app. The only thing the developer can receive is the anonymous make, model and battery size you choose to send on the website page described above.</p>
+<h2>Purchases</h2>
+<p>All features are free for 3 days. After that, one optional one-time purchase unlocks the app; saving a backup of your data always stays free. Google Play handles the payment and your Google account under Google's own privacy policy. The app only asks Google Play, on your phone, whether the purchase was made. The developer receives no personal data from a purchase, only Google's sales reports.</p>
+<h2>Notifications</h2>
+<p>All notifications are made on your phone: car alerts (charging finished, a charging problem the car reports, low battery), the window-left-open alert and charging on the lock screen (both in beta, off until you switch them on), and the optional sync reminder. No push service is involved.</p>
+<h2>Camera and photos</h2>
+<p>Only if you add a photo of your car: the camera app takes that one photo, or you choose it with the system photo picker. The app has no camera permission and no access to your photo library. The photo stays in the app's storage on your phone.</p>
+<h2>Location</h2>
+<p>Only if you tap the location button in <strong>Can I make it?</strong>: Android asks once for your permission, and the app gets your location for that one measurement, while the app is open. It goes only to Google Maps Platform for the route and is not kept. The app never uses your location in the background, and works fully without it, starting from your home place instead. You can change the permission at any time in Android's Settings → Location → App location permissions.</p>
+<p>In <strong>Android Auto</strong>, the app uses your location, if you allowed it, while its screen is on the car's display: to show the chargers around you, how far they are and the battery you would arrive with, and as the start of <strong>Can I make it?</strong>. If you haven't allowed it, the car screen offers to ask; the question then shows on your phone, to answer only when it's safe to do so. Without it, the car screens start from your home place.</p>
+<h2>Your control</h2>
+<ul>
+<li><strong>Settings → Sign out</strong> removes the sign-in. <strong>Sign out &amp; erase all</strong> also deletes every reading, the kept data files, the photos of your cars, the widgets' numbers and the home place.</li>
+<li>Uninstalling the app deletes everything it stored on your phone. A backup file you saved stays where you saved it until you delete it.</li>
+<li><strong>Settings → Data import &amp; export → Raw CSV</strong> gives you your readings, and the monthly report gives you your trips and charges, as CSV files.</li>
+<li>To stop the data at the source, end the data request on the car maker's portal.</li>
+</ul>
+<h2>Who is responsible, and your rights</h2>
+<p>The app is published by a private, independent developer, named on its Google Play page. Because the developer receives no personal data, there is nothing about you for the developer to look up, correct, hand over or delete: everything the app keeps is on your phone, under your control (see above). The data the car sends and the portal holds is the responsibility of the Volkswagen Group company that runs the portal (Volkswagen Group Info Services AG); ask them to exercise your rights over that data, under the EU General Data Protection Regulation or, in the United Kingdom, the UK GDPR. You can also complain to your data protection authority.</p>
+<h2>Children</h2>
+<p>The app is not directed at children and does not knowingly process data about them.</p>
+<h2>Changes and contact</h2>
+<p>Changes to this policy are published on this page. Questions: see the support page, <a href="https://jmap42591.github.io/log-my-watts/support.html">https://jmap42591.github.io/log-my-watts/support.html</a>.</p>
+<footer>Log My Watts is an independent app, not affiliated with, endorsed by or connected to CUPRA, SEAT, Volkswagen, Škoda, Audi or the Volkswagen Group.</footer>
+</main></body>
+</html>
